@@ -1,3 +1,12 @@
+### Roadmap
+
+I'm thinking we'll do the project in two chunks; one will be about development whilst the other will involve distribution.
+
+- Development
+- Distribution
+
+#### [`Details ->`](Roadmap)
+
 ### How to complete this project
 
 Starting on Monday, those interested in joining will take a moment to think about how we can actually download anything via C. Spontaneously, I would imagine us making use of an additional `#include` with features relevant to our goals, but that remains to be seen. Then, we are free to *clone* the repository onto our local computers and get to work.
