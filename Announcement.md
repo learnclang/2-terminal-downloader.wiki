@@ -1,4 +1,4 @@
-### Next Project Starting Tomorrow
+### Next Project Starting Tomorrow, 12 Jan 2015
 #####  User Interface and Distribution.
 
 After the great success of the [Hello, World! project][hw], in which we've managed to fully document every corner of getting up to speed with C in terms of choosing a compiler and text editor on major platforms, time has now come to produce a first user-facing interface in the form of a console-based download application.
