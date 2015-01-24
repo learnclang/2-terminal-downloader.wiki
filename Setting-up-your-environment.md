@@ -7,6 +7,7 @@ You are here.
  If not, go here first.
 
 - https://github.com/learnclang/1-helloworld/wiki/Getting-setup-with-GCC
+
 ### Download, compile and install
 
 Now let's go ahead and download and unpack the `libcurl` source-code.
@@ -97,3 +98,9 @@ $ ./simple
     <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
 ...
 ```
+
+# Conclusion
+
+Wonderful, all is well in the world and we can continue on to developing our Terminal Download Application!
+
+#### [`Writing the software ->`](Writing the software)
