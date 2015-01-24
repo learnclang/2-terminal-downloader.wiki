@@ -74,14 +74,16 @@ $ nano simple.c
 # 1. Now paste the above source code using Ctrl + Shift + V
 # 2. Ctrl + X to quit
 # 3. Y to save
-$ gcc simple.c -o simple -lcurl
+$ gcc simple.c -o simple -l curl
 ```
 
-### -lcurl
+### -l curl
 
 This tells `gcc` to *link* with the library `curl` which we compiled just a few moments ago. When given a string such as this, `gcc` goes ahead and looks in a few places it expects to find libraries such as `curl`, like in the exact place we just installed it into.
 
 By linking with this library, `<curl/curl.h>` curl is made available and can be imported along with the standard library `stdio.h`. Amazing!
+
+- More information about GCC arguments [here](https://gcc.gnu.org/onlinedocs/gcc/Link-Options.html)
 
 ### Run it
 
