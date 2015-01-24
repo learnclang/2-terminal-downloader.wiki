@@ -1,4 +1,4 @@
-### Premise
+# Premise
 
 You are here.
 
@@ -8,7 +8,7 @@ You are here.
 
 - https://github.com/learnclang/1-helloworld/wiki/Getting-setup-with-GCC
 
-### Download, compile and install
+# Download, compile and install
 
 Now let's go ahead and download and unpack the `libcurl` source-code.
 
@@ -31,7 +31,7 @@ $ sudo make install
 
 > The `sudo` at the end means *"Run as Administrator"* and we need to as it will globally shuffle files around so as to make the `libcurl` headers available to us through our `.c` files later on.
 
-### Test
+# Test
 
 To make sure we're at our best, let's try and compile one of the supplied example files from the [http://curl.haxx.se](http://curl.haxx.se/libcurl/c/simple.html) website.
 
