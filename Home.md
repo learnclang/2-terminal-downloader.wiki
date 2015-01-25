@@ -8,6 +8,5 @@ Please enter a URL
 $ lc_download example.com
 $ ./c.png
 ```
-- [[Mission|Mission]]
-- [[Roadmap|Roadmap]]
-- [[Chat|https://gitter.im/learnclang/general]]
+
+#### [`Next: Guide ->](Tutorials)
