@@ -1,5 +1,3 @@
-# Premise
-
 You are here.
 
 [[https://cloud.githubusercontent.com/assets/2152766/5572310/74602a06-8f94-11e4-8375-f5d5d6f1c882.png|width=400px]]
