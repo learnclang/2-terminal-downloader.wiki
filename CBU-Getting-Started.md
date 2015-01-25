@@ -6,7 +6,3 @@ If you aren't familiar with [CodeBlocks][], head on over to the [Getting setup w
 [CodeBlocks]: https://www.google.co.uk/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=codeblocks
 
 #### [`Setting up your environment ->`](CBU Setting up your environment)
-
-### Summary
-
-All in all it is a great library, the problem is that it takes more time to include it in that actually use its API
