@@ -2,6 +2,12 @@
 
 ### Terminal Download
 
+```cmd
+$ lc_download
+Please enter a URL
+$ lc_download example.com
+$ ./c.png
+```
 - [[Mission|Mission]]
 - [[Roadmap|Roadmap]]
 - [[Chat|https://gitter.im/learnclang/general]]
