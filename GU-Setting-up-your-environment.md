@@ -20,7 +20,7 @@ I'm storing it under
 
 Now we can configure, compile and install like this.
 
-```
+```python
 $ cd ~/Downloads/curl-7.40.0   # Enter the directory in which the source code is located
 $ ./configure                  # Run the autotools* configuration
 $ make                         # Compile
