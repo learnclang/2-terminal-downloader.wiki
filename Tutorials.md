@@ -1,0 +1,1 @@
+In the sidebar to your **right**, there are a number of guides targeted at various platforms, libraries and compilers. If you don't find the one suited to your environment or preferred implementation method, feel free to append!
