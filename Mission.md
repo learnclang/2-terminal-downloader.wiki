@@ -36,4 +36,4 @@ The rules are that we may use any resources we have available to us, including i
 
 There may be more than one solution, in fact I encourage you to! Some may take the easy-road and utilise libraries which I am sure there are, whereas other solutions may go closer to the metal and really get close to pulling those bytes off of a connection, buffering an amount in memory, and finally flushing bits out to disk.
 
-### [`Next: Wiki ->`](https://github.com/learnclang/current/wiki)
+#### [`Next: Home ->`](home)
