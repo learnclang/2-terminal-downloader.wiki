@@ -4,9 +4,9 @@ You are here.
 
 [[https://cloud.githubusercontent.com/assets/2152766/5572310/74602a06-8f94-11e4-8375-f5d5d6f1c882.png|width=400px]]
 
- If not, go here first.
+ If not, go here to get set up.
 
-- https://github.com/learnclang/1-helloworld/wiki/Getting-setup-with-GCC
+- [Getting setup with GCC](https://github.com/learnclang/1-helloworld/wiki/Getting-setup-with-GCC)
 
 # Download, compile and install
 
@@ -23,13 +23,16 @@ I'm storing it under
 Now we can configure, compile and install like this.
 
 ```
-$ cd ~/Downloads/curl-7.40.0
-$ ./configure
-$ make
-$ sudo make install
+$ cd ~/Downloads/curl-7.40.0   # Enter the directory in which the source code is located
+$ ./configure                  # Run the autotools* configuration
+$ make                         # Compile
+$ sudo make install            # Install into the global space, with sudo**
 ```
 
-> The `sudo` at the end means *"Run as Administrator"* and we need to as it will globally shuffle files around so as to make the `libcurl` headers available to us through our `.c` files later on.
+> - * Read more about [autotools here][autotools]
+- ** `sudo` means *"Run as Administrator"*. You may be prompted for your password.
+
+[autotools]: http://en.wikipedia.org/wiki/Configure_script
 
 # Test
 
@@ -80,6 +83,31 @@ $ gcc simple.c -o simple -l curl
 ### -l curl
 
 This tells `gcc` to *link* with the library `curl` which we compiled just a few moments ago. When given a string such as this, `gcc` goes ahead and looks in a few places it expects to find libraries such as `curl`, like in the exact place we just installed it into.
+
+We can inspect these paths, by running the following command.
+
+```bash
+$ gcc -xc -E -v -
+```
+
+At the very end, you should see something like this.
+
+```bash
+#include <...> search starts here:
+ /usr/lib/gcc/x86_64-linux-gnu/4.6/include
+ /usr/local/include
+ /usr/lib/gcc/x86_64-linux-gnu/4.6/include-fixed
+ /usr/include/x86_64-linux-gnu
+ /usr/include
+```
+
+And if we take a look at, for example, `/usr/local/include` we can indeed see that therein lies `curl`.
+
+```bash
+$ cd /usr/local/include
+$ ls
+curl
+```
 
 By linking with this library, `<curl/curl.h>` curl is made available and can be imported along with the standard library `stdio.h`. Amazing!
 
