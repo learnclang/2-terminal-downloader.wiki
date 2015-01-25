@@ -1,17 +1,14 @@
 ```c
+/*Download file from a terminal
+
+Usage:
+    $ lc_download http://google.com
+
+*/
+
 #include <stdio.h>
 #include <libgen.h> // For basename()
 #include <curl/curl.h>
-
-
-/*
- * From http://stackoverflow.com/questions/7963170/how-to-do-remove-the-last-occurrence-of-a-string-from-another-string
-*/
-size_t write_data(void *ptr, size_t size, size_t nmemb, FILE *stream) {
-    size_t written;
-    written = fwrite(ptr, size, nmemb, stream);
-    return written;
-}
 
 
 int main(int argc, char* args[]) {
@@ -21,6 +18,8 @@ int main(int argc, char* args[]) {
         printf("Please enter a URL");
         return 1;
     }
+
+    char *url = args[1];
 
     // Declare a pointer to a CURL *easy* handle
     // http://curl.haxx.se/libcurl/c/curl_easy_init.html
@@ -37,11 +36,7 @@ int main(int argc, char* args[]) {
     // http://curl.haxx.se/libcurl/c/curl_easy_init.html
     curl = curl_easy_init();
     if(curl) {
-        // We configure the `curl` struct to point
-        // to the first argument we passed from the
-        // terminal.
-        curl_easy_setopt(curl, CURLOPT_URL, args[1]);
-        curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, write_data);
+        curl_easy_setopt(curl, CURLOPT_URL, url);
 
         // Now that we've passed the full url, let's
         // get the last part of the URL, which will
@@ -52,6 +47,9 @@ int main(int argc, char* args[]) {
 
         // Perform the request, res will get the return code
         res = curl_easy_perform(curl);
+        if(res != CURLE_OK)
+          fprintf(stderr, "Could not download file: %s\n",
+                  curl_easy_strerror(res));
 
         // Always cleanup
         curl_easy_cleanup(curl);
