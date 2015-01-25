@@ -2,6 +2,8 @@
 
 ### Terminal Download
 
+Download any file off the internet! Wow!
+
 ```cmd
 $ lc_download
 Please enter a URL
