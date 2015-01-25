@@ -8,4 +8,4 @@ Terminal Download Application
 **Tutorials**
 
 - [[GCC and Ubuntu|GU Getting Started]]
-- [[CodeBlocks|CB Getting Started]]
+- [[CodeBlocks and Ubuntu|CBU Getting Started]]
