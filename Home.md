@@ -2,7 +2,7 @@
 
 ### Terminal Download
 
-Download any file off the internet! Wow!
+Download *any* file off the internet! Wow!
 
 ```cmd
 $ lc_download
