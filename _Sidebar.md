@@ -9,8 +9,8 @@ Terminal Download Application
 [**Tutorials**](Tutorials)
 
 - [[GCC and Ubuntu|GU Getting Started]]
-  - [[Setting up your environment|GU Setting up your environment]]
-  - [[Writing the software|Writing the software]]
+  - [[Environment|GU Setting up your environment]]
+  - [[Source Code|Writing the software]]
 - [[CodeBlocks and Ubuntu|CBU Getting Started]]
-  - [[Setting up your environment|CBU Setting up your environment]]
-  - [[Writing the software|Writing the software]]
+  - [[Environment|CBU Setting up your environment]]
+  - [[Source Code|Writing the software]]
