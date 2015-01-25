@@ -17,4 +17,4 @@ And here is how it works via CodeBlocks.
 2. link "include" folder:
   - Project `>` Build Options `>` Search Directory `>` Compiler `>` Add `>` "Path to include folder"
 
-#### [`Writing the software ->`](CBU Writing the software)
+#### [`Writing the software ->`](Writing the software)
