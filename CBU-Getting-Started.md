@@ -1,26 +1,11 @@
-### Overview
+The following pages will take you through creating our awesome terminal download application using **GCC** and **CodeBlocks** running under **Ubuntu**.
 
-libCurl is a library that allows us to perform URL requests, saving us the tedious configuration of the socket.
-It allows us to work with any network protocol known and we can do it with most of the most popular languages.
-Another reason why the choice fell on libcurl is that at first glance seemed simple configuration ..I say seemed because actually download the library has proved futile.
-In short only using CMake we can compile the library for our system
+If you aren't familiar with [CodeBlocks][], head on over to the [Getting setup with CodeBlocks guide][guide] to get up and running.
 
-### Installing libcurl
+[guide]: https://github.com/learnclang/1-helloworld/wiki/Getting-setup-with-CodeBlocks
+[CodeBlocks]: https://www.google.co.uk/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=codeblocks
 
-*A summary steps required to get an installation going*
-
-### Compiling Hello World with libcurl
-
-From Terminal:
-> gcc -I "path to include folder" -o "application name" main.c "path to libcurl.a"
-
-From IDE(CodeBlocks):
-I used CodeBlocks so once installed we have to:
-
-1. link library:
-  - Project `>` Build Options `>` Linker Settings `>` Add `>` "Path to libcurl.a"
-2. link "include" folder:
-  - Project `>` Build Options `>` Search Directory `>` Compiler `>` Add `>` "Path to include folder"
+#### [`Setting up your environment ->`](CBU Setting up your environment)
 
 **helloworld.c**
 
