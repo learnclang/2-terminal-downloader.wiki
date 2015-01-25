@@ -58,3 +58,15 @@ int main(int argc, char* args[]) {
     return 0;
 }
 ```
+
+# Conclusion
+
+We've now written our Terminal Download Application and are ready to start using it!
+
+```bash
+$ ./lc_download https://raw.githubusercontent.com/learnclang/current/master/img/c.png
+```
+
+You should now have the file `c.png` in your current directory.
+
+Success!
