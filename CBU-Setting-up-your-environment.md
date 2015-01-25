@@ -16,3 +16,5 @@ And here is how it works via CodeBlocks.
   - Project `>` Build Options `>` Linker Settings `>` Add `>` "Path to libcurl.a"
 2. link "include" folder:
   - Project `>` Build Options `>` Search Directory `>` Compiler `>` Add `>` "Path to include folder"
+
+#### [`Writing the software`](CBU Writing the software)
