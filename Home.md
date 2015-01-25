@@ -9,4 +9,4 @@ $ lc_download example.com
 $ ./c.png
 ```
 
-#### [`Next: Guide ->](Tutorials)
+#### [`Next: Guide ->`](Tutorials)
