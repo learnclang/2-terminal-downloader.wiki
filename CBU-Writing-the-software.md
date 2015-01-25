@@ -19,3 +19,7 @@ printf("\n");
 printf("End\n");
 return 0
   ```
+
+### Conclusion
+
+All in all it is a great library, the problem is that it takes more time to include it in that actually use its API
