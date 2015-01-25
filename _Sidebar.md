@@ -3,6 +3,7 @@ Terminal Download Application
 **Table of contents**
 
 - [[Home|Home]]
+- [[Mission|Mission]]
 
 **Tutorials**
 
