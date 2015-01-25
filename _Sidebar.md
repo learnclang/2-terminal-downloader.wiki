@@ -6,7 +6,7 @@ Terminal Download Application
 - [[Mission|Mission]]
 - [[Roadmap|Roadmap]]
 
-[[**Tutorials**|Tutorials]]
+[**Tutorials**](Tutorials)
 
 - [[GCC and Ubuntu|GU Getting Started]]
 - [[CodeBlocks and Ubuntu|CBU Getting Started]]
